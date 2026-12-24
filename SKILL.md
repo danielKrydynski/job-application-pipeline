@@ -15,7 +15,8 @@ anyone can run a careful application process with it. A paid version adds the
 judgment and templates — a detailed preflight checklist, tailoring templates,
 a weekly cadence guide, a log validator script, follow-up email templates, a
 weekly unemployment-filing module, and a worked end-to-end example. See
-`README.md` at the product root for the full split.
+`README.md` at the product root for the full split. Paid version ($24
+one-time): https://849792324055.gumroad.com/l/ffvnzc
 
 ## Before you start
 

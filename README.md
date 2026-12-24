@@ -55,8 +55,7 @@ A paid version adds the judgment and the templates: the full preflight
 checklist with a clearance decision tree, tailoring templates (before/after
 bullets, summary rewrites, salary research), a weekly cadence guide, a log
 validator script, follow-up email templates, a weekly unemployment-filing
-module, and a worked end-to-end example. $24 one-time. (Purchase link
-coming soon.)
+module, and a worked end-to-end example. $24 one-time: https://849792324055.gumroad.com/l/ffvnzc
 
 ## License
 
